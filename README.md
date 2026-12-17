@@ -2,7 +2,7 @@
 
 A Java Spring Boot-based web application for evaluating and comparing cloud storage performance under varying workload conditions using latency and throughput analysis.
 
-Overview
+# Overview
 
 The Cloud Storage Performance Analyzer is designed to measure and analyze the performance of cloud storage services under different operating conditions. The system performs file upload and download operations while varying file sizes, network delays, and concurrent requests.
 
@@ -10,7 +10,7 @@ It collects performance metrics, calculates latency and throughput, stores exper
 
 The initial implementation focuses on Amazon S3, with the possibility of extending the framework to Google Cloud Storage and Azure Blob Storage.
 
-Objectives
+# Objectives
 
 - Measure cloud storage upload and download latency.
 - Calculate upload and download throughput.
@@ -21,7 +21,7 @@ Objectives
 - Visualize performance metrics through interactive dashboards.
 - Compare cloud storage performance across test scenarios.
 
-Technologies Used
+# Technologies Used
 
 Technology| Purpose
 Java| Backend programming
@@ -330,6 +330,7 @@ Note: These instructions describe the planned setup and should be updated to mat
 - Contributor 1: Vignesh M
 - Contributor 2: Kishore M
 - Contributor 3: Jaswanth S
+- Guide : Dr Malathi K
 
 # Conclusion
 
