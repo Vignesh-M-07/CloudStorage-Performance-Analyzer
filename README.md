@@ -1,5 +1,4 @@
 # CloudStorage-Performance-Analyzer
-Cloud Storage Performance Analyzer
 
 A Java Spring Boot-based web application for evaluating and comparing cloud storage performance under varying workload conditions using latency and throughput analysis.
 
@@ -328,9 +327,9 @@ Team Details
 
 Contributors
 
-- Contributor 1: [Name]
-- Contributor 2: [Name]
-- Contributor 3: [Name]
+- Contributor 1: Vignesh M
+- Contributor 2: Kishore M
+- Contributor 3: Jaswanth S
 
 Conclusion
 
