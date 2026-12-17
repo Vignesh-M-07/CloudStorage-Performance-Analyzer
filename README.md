@@ -36,7 +36,7 @@ Maven| Dependency management
 Git & GitHub| Version control
 Chart.js| Data visualization
 
-System Architecture
+# System Architecture
 
                   USER
                     |
@@ -86,7 +86,7 @@ System Architecture
              v
      PERFORMANCE DASHBOARD
 
-Main Modules
+# Main Modules
 
 1. User and Test Configuration Management
 
@@ -138,7 +138,7 @@ Main Modules
 - Visualize results across different test scenarios.
 - Present historical performance reports.
 
-Performance Metrics
+# Performance Metrics
 
 Metric| Description
 Latency| Time taken to complete a storage operation
@@ -150,7 +150,7 @@ Concurrent Requests| Number of simultaneous operations
 Network Delay| Additional delay introduced during testing
 Average Latency| Average execution time across multiple tests
 
-Mathematical Formulas
+# Mathematical Formulas
 
 Latency:
 
@@ -183,7 +183,7 @@ Test 7| Multiple concurrent requests
 Test 8| Repeated performance testing
 Test 9| Cloud storage provider comparison
 
-Working Methodology
+# Working Methodology
 
 1. The user accesses the web application.
 2. The user selects a cloud storage provider.
@@ -196,7 +196,7 @@ Working Methodology
 9. The analytics engine processes the collected data.
 10. The dashboard displays performance graphs and reports.
 
-Expected Outputs
+# Expected Outputs
 
 - Average upload latency.
 - Average download latency.
@@ -210,7 +210,7 @@ Expected Outputs
 
 Note: Actual benchmark values will be generated through experiments. No performance results are assumed in advance.
 
-Advantages
+# Advantages
 
 - Provides centralized cloud storage performance evaluation.
 - Measures latency and throughput under varying conditions.
@@ -220,7 +220,7 @@ Advantages
 - Provides graphical analysis and comparison reports.
 - Supports future multi-cloud integration.
 
-Limitations
+# Limitations
 
 - Performance depends on internet connectivity and network conditions.
 - Cloud provider availability may affect test execution.
@@ -229,7 +229,7 @@ Limitations
 - Large concurrent workloads require additional system resources.
 - Cloud storage operations may involve additional costs.
 
-Future Enhancements
+# Future Enhancements
 
 - Integrate Google Cloud Storage and Azure Blob Storage.
 - Introduce AI/ML-based performance prediction.
@@ -239,7 +239,7 @@ Future Enhancements
 - Introduce cost-based cloud storage comparison.
 - Develop intelligent cloud storage recommendations.
 
-Project Structure
+# Project Structure
 
 CloudStorage-Performance-Analyzer/
 |
@@ -279,12 +279,12 @@ Prerequisites
 - AWS account and S3 bucket.
 - Git.
 
-Step 1: Clone the Repository
+# Step 1: Clone the Repository
 
 git clone https://github.com/YOUR-USERNAME/CloudStorage-Performance-Analyzer.git
 cd CloudStorage-Performance-Analyzer
 
-Step 2: Configure MySQL
+# Step 2: Configure MySQL
 
 Create a database:
 
@@ -297,15 +297,15 @@ spring.datasource.username=YOUR_DB_USERNAME
 spring.datasource.password=YOUR_DB_PASSWORD
 spring.jpa.hibernate.ddl-auto=update
 
-Step 3: Configure AWS S3
+# Step 3: Configure AWS S3
 
 Configure AWS credentials securely using an IAM role, AWS profile, or environment variables. Do not commit access keys or secret keys to GitHub.
 
-Step 4: Build the Application
+# Step 4: Build the Application
 
 mvn clean install
 
-Step 5: Run the Application
+# Step 5: Run the Application
 
 mvn spring-boot:run
 
@@ -315,7 +315,7 @@ http://localhost:8080
 
 Note: These instructions describe the planned setup and should be updated to match the completed implementation.
 
-Team Details
+# Team Details
 
 - Team Size: 3 Members
 - Project Domain: Cloud Computing
@@ -325,19 +325,19 @@ Team Details
 - Frontend: HTML, CSS, JavaScript
 - Cloud Platform: Amazon S3
 
-Contributors
+# Contributors
 
 - Contributor 1: Vignesh M
 - Contributor 2: Kishore M
 - Contributor 3: Jaswanth S
 
-Conclusion
+# Conclusion
 
 The Cloud Storage Performance Analyzer provides a framework for evaluating cloud storage performance using latency and throughput measurements. By conducting experiments with varying file sizes, network conditions, and concurrent workloads, the system helps users understand storage performance variations and identify potential bottlenecks.
 
 The application combines Java Spring Boot, REST APIs, MySQL, and cloud storage integration to provide a centralized performance evaluation platform. Future enhancements can introduce multi-cloud integration, machine learning-based prediction, and intelligent storage recommendations.
 
-License
+# License
 
 This project is developed for academic and educational purposes. A suitable open-source license can be added when the team decides how the code may be reused.
 
