@@ -1,4 +1,4 @@
-# CloudStorage-Performance-Analyzer
+# Cloud Storage Analyzer with Varying Factors of Latency and Throughput
 
 A Java Spring Boot-based web application for evaluating and comparing cloud storage performance under varying workload conditions using latency and throughput analysis.
 
